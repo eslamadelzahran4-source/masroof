@@ -2,7 +2,7 @@
 
 A monthly budget tracker in Egyptian pounds (EGP). React + Vite, data stored on the device.
 
-**Live:** https://USERNAME.github.io/masroof/
+**Live:** https://eslamadelzahran4-source.github.io/masroof/
 
 ## What it does
 
